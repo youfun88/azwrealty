@@ -99,7 +99,7 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </script>
 <h1>Developer review · SEO / AEO / GEO</h1>
 <p>Search and AI-visibility changes for Yufan to approve: titles, descriptions, schema, internal links, llms.txt, sitemap, keywords. Content changes go to the owner at <a href="/pending/">/pending</a>. Not linked from the site and not indexed. The GX10 job applies approved changes at its next run (every 8 hours).</p>
-<p class="updated">Updated 2026-12-14.</p>
+<p class="updated">Updated 2026-12-15.</p>
 
 <!-- review-ui (/pending/review-ui.js + .css, shared by /pending and /pending/yufan):
   - Language: an EN / 中文 switch shows one language. Write every explanation, note, label and question twice, each in
@@ -130,7 +130,28 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </div>
 -->
 <h2>Waiting for approval</h2>
-<p>Nothing yet.</p>
+<div class="item" data-item="[Yufan] AB 1482 guide: schema names the licensed broker as reviewer" data-type="setting" data-page="AB 1482 guide" data-page-zh="AB 1482 指南" data-status="approved" data-approved="2026-12-15">
+<h3>1. [Yufan] AB 1482 guide: schema names the licensed broker as reviewer</h3>
+<p lang="en"><strong>Why:</strong> AI check 2026-12-13 (3 engines, 11 questions), Q10 "How do I find a property manager in San Diego who is familiar with California rent control and tenant laws like AB 1482?": Azure Waves named in 0 of 3 answers and not cited; Utopia, Realty Management Group and FBS each named by 2. Earlier runs skipped this question because the page was "Discovered - not indexed"; Search Console now shows 26 of 26 pages indexed (12-14), so it was studied this run (rule book 8a). The cited AB 1482 pages (Palm Tree Properties, FBS) carry a named Person author in schema, and Palm Tree shows the broker's DRE number; this guide already matches them on content (what the law covers, exemptions, notice rules, FAQ, official sources). This guide's schema names only the company. Same change as the four guides already live (fee percentage, out-of-state condo, screening and rent collection, maintenance): the broker Person gets an id and a WebPage node says he reviewed the page. Nothing visible changes.</p>
+<p lang="zh-Hant"><strong>原因：</strong>AI 檢查 2026-12-13（3 個引擎，11 個問題），Q10「如何在聖地牙哥找到熟悉加州租金管制和 AB 1482 等租客法律的物業經理？」：3 個回答都沒有提到或引用 Azure Waves；Utopia、Realty Management Group、FBS 各被 2 個提到。 之前因為頁面「已發現，尚未編入索引」而略過；Search Console 12-14 顯示 26 頁全部已編入索引，所以本次依規則書 8a 研究。被引用的 AB 1482 頁面（Palm Tree、FBS）在 schema 有具名的 Person 作者，Palm Tree 也顯示經紀人 DRE 號碼；這篇指南在內容上已相當（法律範圍、豁免、通知規定、FAQ、官方來源）。 這篇指南的 schema 只寫公司。和已上線的四篇指南做同樣的修改：經紀人 Person 加上 id，新增 WebPage 節點說明此頁由他審閱。頁面外觀不變。</p>
+<ul>
+<li><strong lang="en">Article mainEntityOfPage:</strong><strong lang="zh-Hant">Article mainEntityOfPage：</strong><span class="ba was"><b>Before</b>"https://www.azwrealty.com/san-diego-property-manager-ab-1482/"</span><span class="ba now"><b>After</b>{"@id": "https://www.azwrealty.com/san-diego-property-manager-ab-1482/#webpage"} (new WebPage node: reviewedBy Hans Chiang (#broker), lastReviewed 2026-11-26; broker Person gets "@id": "#broker")</span></li>
+</ul>
+<p lang="en">Branch <code>seo/ab-1482-reviewed-by-broker</code>. Auto-approved (Yufan's standing approval); goes live at the next run.</p>
+<p lang="zh-Hant">分支 <code>seo/ab-1482-reviewed-by-broker</code>。已自動同意（Yufan 的長期同意），下次更新時上線。</p>
+<div class="links"><a href="/san-diego-property-manager-ab-1482/" target="_blank" rel="noopener">Live page</a></div>
+</div>
+<div class="item" data-item="[Yufan] Hire-or-self-manage guide: schema names the licensed broker as reviewer" data-type="setting" data-page="Hire or self-manage guide" data-page-zh="自管或委託指南" data-status="approved" data-approved="2026-12-15">
+<h3>2. [Yufan] Hire-or-self-manage guide: schema names the licensed broker as reviewer</h3>
+<p lang="en"><strong>Why:</strong> AI check 2026-12-13 (3 engines, 11 questions), Q8 "Should I hire a property manager or self-manage my San Diego rental, and who do locals recommend?": Azure Waves named in 0 of 3 answers and not cited; Good Life, Realty Management Group and Ziprent each named by 2. Earlier runs skipped this question because the page was "Discovered - not indexed"; Search Console now shows 26 of 26 pages indexed (12-14), so it was studied this run (rule book 8a). The leader's cited page (Good Life, "Should I hire a property manager") shows "Published by" and "Reviewed by" names with a DRE number and has a Person author in schema; this guide already matches it on content (when each path makes sense, checks for a recommended manager, FAQ). The rest of the answers come from listicles and directories (Needs Yufan). This guide's schema names only the company. Same change as the four guides already live (fee percentage, out-of-state condo, screening and rent collection, maintenance): the broker Person gets an id and a WebPage node says he reviewed the page. Nothing visible changes.</p>
+<p lang="zh-Hant"><strong>原因：</strong>AI 檢查 2026-12-13（3 個引擎，11 個問題），Q8「聖地牙哥的出租房應該請物業經理還是自己管理？當地人推薦誰？」：3 個回答都沒有提到或引用 Azure Waves；Good Life、Realty Management Group、Ziprent 各被 2 個提到。 之前因為頁面「已發現，尚未編入索引」而略過；Search Console 12-14 顯示 26 頁全部已編入索引，所以本次依規則書 8a 研究。領先者被引用的頁面（Good Life「Should I hire a property manager」）顯示「Published by」和「Reviewed by」姓名與 DRE 號碼，schema 有 Person 作者；這篇指南在內容上已相當（何時各自合適、如何查核推薦的經理、FAQ）。其餘答案來自排行榜和名錄（列在 Needs Yufan）。 這篇指南的 schema 只寫公司。和已上線的四篇指南做同樣的修改：經紀人 Person 加上 id，新增 WebPage 節點說明此頁由他審閱。頁面外觀不變。</p>
+<ul>
+<li><strong lang="en">Article mainEntityOfPage:</strong><strong lang="zh-Hant">Article mainEntityOfPage：</strong><span class="ba was"><b>Before</b>"https://www.azwrealty.com/how-to-vet-a-san-diego-property-manager/"</span><span class="ba now"><b>After</b>{"@id": "https://www.azwrealty.com/how-to-vet-a-san-diego-property-manager/#webpage"} (new WebPage node: reviewedBy Hans Chiang (#broker), lastReviewed 2026-12-01; broker Person gets "@id": "#broker")</span></li>
+</ul>
+<p lang="en">Branch <code>seo/vet-manager-reviewed-by-broker</code>. Auto-approved (Yufan's standing approval); goes live at the next run.</p>
+<p lang="zh-Hant">分支 <code>seo/vet-manager-reviewed-by-broker</code>。已自動同意（Yufan 的長期同意），下次更新時上線。</p>
+<div class="links"><a href="/how-to-vet-a-san-diego-property-manager/" target="_blank" rel="noopener">Live page</a></div>
+</div>
 </div>
 </div>
 
